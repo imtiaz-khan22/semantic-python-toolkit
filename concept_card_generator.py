@@ -89,7 +89,7 @@ print("========================================")
 print("           TAXONOMY SUMMARY             ")
 print("========================================")
 total_concepts = 5
-total_concepts = 5
+total_concepts = 4
 deprecated_concepts = 1
 
 active_concepts = total_concepts - deprecated_concepts
