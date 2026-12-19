@@ -17,7 +17,7 @@ print(f"Original Synonym Count: {len(alternative_labels)}")
 alternative_labels[2] = "Paracetamolum"
 alternative_labels.append("N-acetyl-p-aminophenol")
 #print(alternative_labels)
-#alternative_labels.remove("APAP")
+alternative_labels.remove("APAP")
 #print(alternative_labels)
 print(f"Acetaminophen Available: {'Acetaminophen' in alternative_labels}")
 
