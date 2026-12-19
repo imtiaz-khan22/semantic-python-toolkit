@@ -44,7 +44,7 @@ basic taxonomy statistics.
 ### Python Concepts Demonstrated
 
 - Variables and assignment
-- Strings, integers, floats and Booleans
+- Strings, integers and floats
 - Arithmetic operators
 - String methods
 - Method chaining
@@ -102,3 +102,15 @@ Professional developing Python and AI skills.
 
 This project is licensed under the MIT License.
 taxonomy management, ontology engineering, semantic data quality and knowledge graph automation.
+
+## Current Limitations
+
+This project represents the first stage of the Semantic Python Toolkit.
+
+- Taxonomy concepts are stored using individual Python variables.
+- The dataset is currently embedded within the Python script.
+- Total and deprecated concept counts are manually supplied.
+- Concept metadata validation is not yet automated.
+- CSV, JSON, RDF and knowledge graph integration are planned for future versions.
+
+These limitations will be addressed incrementally as the toolkit evolves.
