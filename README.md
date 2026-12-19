@@ -1,2 +1,104 @@
-# semantic-python-toolkit
-Python utilities for taxonomy management, ontology engineering, semantic data quality and knowledge graph automation.
+# Semantic Python Toolkit
+
+A collection of Python utilities for taxonomy management,
+ontology engineering, semantic data quality and knowledge
+graph automation.
+
+## About the Project
+
+Semantic Python Toolkit is a learning-driven portfolio
+project that combines knowledge engineering expertise
+with Python programming.
+
+The objective is to gradually develop practical utilities
+that automate semantic data-management activities.
+
+## Project 01: Concept Card Generator
+
+### Business Problem
+
+Taxonomy engineers frequently need to review, validate
+and present concept metadata in a consistent format.
+
+This utility demonstrates how Python can generate
+human-readable taxonomy concept cards and calculate
+basic taxonomy statistics.
+
+### Features
+
+- Display taxonomy concept identifiers
+- Display preferred labels and definitions
+- Represent parent concept identifiers
+- Display concept lifecycle status
+- Calculate active concept counts
+- Calculate active concept percentages
+- Normalise taxonomy labels
+- Preserve original preferred labels
+
+### Technologies Used
+
+- Python 3
+- Visual Studio Code
+- GitHub
+
+### Python Concepts Demonstrated
+
+- Variables and assignment
+- Strings, integers, floats and Booleans
+- Arithmetic operators
+- String methods
+- Method chaining
+- Formatted strings (f-strings)
+- String immutability
+
+## Dataset
+
+The project uses five fictional healthcare taxonomy
+concepts for educational purposes.
+
+The dataset does not contain proprietary company data
+or authoritative biomedical terminology.
+
+## How to Run
+
+Download the Python file and execute:
+
+```bash
+python concept_card_generator.py
+```
+
+No external Python libraries are required.
+
+## Sample Output
+
+```text
+TAXONOMY SUMMARY
+
+Total Concepts      : 5
+Active Concepts     : 4
+Deprecated Concepts : 1
+Active Percentage   : 80.0%
+```
+
+## Development Roadmap
+
+- [x] Concept Card Generator
+- [ ] Structured Taxonomy Manager
+- [ ] Taxonomy Quality Validator
+- [ ] Reusable Semantic Utilities
+- [ ] CSV and JSON Taxonomy Processor
+- [ ] SKOS and RDF Processor
+- [ ] Knowledge Graph Integration
+- [ ] AI-powered Semantic Applications
+
+## Author
+
+Imtiaz Khan
+
+Knowledge Engineering and Semantic Data Management
+Professional developing Python and AI skills.
+
+## License
+
+This project is licensed under the MIT License.
+taxonomy management, ontology engineering, semantic data quality and knowledge graph automation.
