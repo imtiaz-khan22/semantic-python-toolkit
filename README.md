@@ -91,6 +91,17 @@ Active Percentage   : 80.0%
 - [ ] Knowledge Graph Integration
 - [ ] AI-powered Semantic Applications
 
+
+## Week 2 – Python Data Structures
+
+### Lesson 1 – SKOS Label Manager
+
+A Python script demonstrating the application of Python 
+fundamentals to SKOS label management and knowledge engineering.
+
+[View Python Script](week_02/lesson_01/skos_label_manager.py)
+
+
 ## Author
 
 Imtiaz Khan
