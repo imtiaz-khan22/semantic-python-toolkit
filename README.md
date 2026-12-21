@@ -106,7 +106,7 @@ fundamentals to SKOS label management and knowledge engineering.
 A Python script demonstrating the application of Python 
 dictionaries to SKOS metadata management and knowledge engineering.
 
-[View Python Script](week_02/lesson_02/concept_metadata_manager.py)
+[View Python Script](week_02/lesson_02/concept_metadata_manager)
 
 
 ## Author
