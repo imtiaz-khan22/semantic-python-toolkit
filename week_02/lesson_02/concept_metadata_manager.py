@@ -68,3 +68,6 @@ print(f"Definition Exists : {"definition" in concept}")
 print(f"Definition Empty : {concept['definition'] == ""}")
 print(f"Language Exists : {"language" in concept}")
 print(f"Review Date : {concept.get("review_date", 'no review date found')}")
+
+# Final Report
+print(concept)
