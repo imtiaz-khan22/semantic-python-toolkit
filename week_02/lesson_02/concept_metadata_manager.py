@@ -13,46 +13,58 @@ concept = {
         "version": 1
     }
 }
+
+
+# Initialize the source concept record
 print('========================================')
 print('        CONCEPT METADATA MANAGER        ')
 print('========================================')
 
-print(f"Concept ID : {concept["id"]}")
+# Display original metadata
+print(f"Concept ID : {concept['id']}")
+print(f"Preferred Label : {concept['preferred_label']}")
+print(f"Definition : {concept['definition']}")
+print(f"Parent Concept : {concept['parent']}")
+print(f"Lifecycle Status: {concept['status']}")
+
+# Enrich concept metadata
 concept.update({"preferred_label": "Myocardial Infarction"})
-print(f"Preferred Label : {concept["preferred_label"]}")
-concept.update({"definition": "Heart Attack"})
-print(f"Definition : {concept["definition"]}")
-print(f"Parent Concept : {concept["parent"]}")
 concept.update({"status": "Active"})
-print(f"Lifecycle Status: {concept["status"]}")
+concept.update({"definition": "Heart Attack"})
 concept.update({"language": "en"})
-print(f"Language : {concept.get("language")}")
+print(f"Updated Preferred Label : {concept['preferred_label']}")
+print(f"Updated Definition : {concept['definition']}")
+print(f"Updated Lifecycle Status: {concept['status']}")
+print(f"Updated Language : {concept.get("language")}")
 print()
+
+# Manage alternative labels
 print('ALTERNATIVE LABELS')
 print('----------------------------------------')
-concept["alternative_labels"].append("Cardiac Infarction")
-concept["alternative_labels"].remove("MI")
+concept['alternative_labels'].append("Cardiac Infarction")
+concept['alternative_labels'].remove("MI")
 
-concept["alternative_labels"].sort()
+concept['alternative_labels'].sort()
 print(f"Labels : {concept['alternative_labels']}")
-alt_labels = len(concept["alternative_labels"])
+alt_labels = len(concept['alternative_labels'])
 print(f"Total Alternative Labels: {alt_labels}")
 print()
+
+# Update provenance information
 print('PROVENANCE')
 print('----------------------------------------')
 print(f"Source : {concept['provenance']['source']}")
-print(concept["provenance"]["version"])
-
-concept["provenance"].update( {"version": 2})
-
 print(f"Version : {concept['provenance']['version']}")
-concept["provenance"].update({"reviewed_by": "Imtiaz Khan"})
+concept['provenance'].update( {"version": 2})
+concept['provenance'].update({"reviewed_by": "Imtiaz Khan"})
+print(f"Updated Version : {concept['provenance']['version']}")
 print(f"Reviewed By:  {concept['provenance']['reviewed_by']}")
-# print(concept["provenance"])
 print()
+
+# Perform metadata quality checks
 print('METADATA QUALITY CHECKS')
 print('----------------------------------------')
 print(f"Definition Exists : {"definition" in concept}")
-print(f"Definition Empty : {"definition" in concept.values()}")
-print(f"Language Exists : {"Language" in concept}")
+print(f"Definition Empty : {concept['definition'] == ""}")
+print(f"Language Exists : {"language" in concept}")
 print(f"Review Date : {concept.get("review_date", 'no review date found')}")
