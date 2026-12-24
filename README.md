@@ -108,6 +108,13 @@ dictionaries to SKOS metadata management and knowledge engineering.
 
 [View Python Script](week_02/lesson_02/concept_metadata_manager.py)
 
+### Lesson 4 - Ontology Mapping Validator
+
+A python script demonstrating the application of Python
+loops to validate ontology mappings
+
+[view Python Script](week_02/lesson_04/ontology_mapping_validator.py)
+
 
 ## Author
 
